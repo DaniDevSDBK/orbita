@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Órbita</title>
+  <rect width="128" height="128" rx="29" fill="#0a0d18"/>
+  <g transform="rotate(-22 64 64)" fill="none" stroke="#b59cff" stroke-width="6" stroke-linecap="round"><path d="M16 64A48 13 0 0 1 112 64"/></g><circle cx="64" cy="64" r="27" fill="#eef1f7"/><g transform="rotate(-22 64 64)" fill="none" stroke-linecap="round"><path d="M16 64A48 13 0 0 0 112 64" stroke="#0a0d18" stroke-width="11" stroke-linecap="butt"/><path d="M16 64A48 13 0 0 0 112 64" stroke="#b59cff" stroke-width="6"/></g><circle cx="106" cy="44" r="12" fill="#0a0d18"/><circle cx="106" cy="44" r="8" fill="#8fb8ff"/>
+</svg>

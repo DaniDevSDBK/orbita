@@ -1,0 +1,16 @@
+{
+  "appId": "es.orbita.aprendizaje",
+  "appName": "Órbita",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "appStartPath": "/index.html?boot=2"
+  },
+  "plugins": {
+    "SystemBars": {
+      "style": "DARK"
+    }
+  }
+}
